@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.esaias_21.twa",
+        "sha256_cert_fingerprints": ["5C:02:49:F5:C0:F4:BC:58:9E:D3:E6:2B:54:82:D2:19:1F:E4:82:B3:A3:C7:58:26:4F:5B:C9:A3:8B:00:F3:E0"]
+      }
+    }]
